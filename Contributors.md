@@ -17,7 +17,7 @@
 - [Parinita](https://github.com/parinita1005)
 [BHAVISHYA RAJ](https://www.linkedin.com/in/bhavishyaraj) -Let's hv a chat!!
 - [Manas Arora] (https://github.com/manasarora02) - I am Manas and this is the start of my open source journey!
-- [Devam Joshi] (https://github.com/devamjoshi142582) - Devam here, this would be start of my open source contribution ! 
+- [Devam Joshi] (https://github.com/devamjoshi142582) - Devam here, this would be start of my open source contribution! 
 - [Arjun Verma](https://github.com/backend-glitch) - I am the 8,582nd contributor !!
 - [Ayush](https://github.com/ItsHardikSoni) - Hey folks, I am Ayush and this is my first contribution!
 - [Shashank Reddy Dachani](https://github.com/dachani2008-source)
